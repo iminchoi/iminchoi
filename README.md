@@ -7,12 +7,3 @@ AI/LLM 개발자를 목표로 공부하고 있습니다.
 📫 연락처: chlalsmin@gmail.com
 
 
- 
-
-#### ⚡ Currently Learning
- 
-```text
-Python  |  ML  |  DL  |  Prompt Engineering  |  Multi-Agent Systems
-```
- 
----
